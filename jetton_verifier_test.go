@@ -268,11 +268,3 @@ func TestParseAccountID(t *testing.T) {
 	masterchain := mustParseAccountID("-1:729c13b6df2c07cbf0a06ab63d34af454f3d320ec1bcd8fb5c6d24d0806a17c2")
 	require.Equal(t, int32(-1), masterchain.workchain)
 }
-
-func mustParseAccountID(s string) accountID {
-	id, err := parseAccountID(s)
-	if err != nil {
-		panic(err)
-	}
-	return id
-}
